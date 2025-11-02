@@ -1,0 +1,4 @@
+﻿  Pr7.1.it.cpp
+C:\Users\vital\source\repos\Pr7.1.it\Pr7.1.it\Pr7.1.it.cpp(45,13): warning C4566: character represented by universal-character-name '\u2191' cannot be represented in the current code page (1251)
+C:\Users\vital\source\repos\Pr7.1.it\Pr7.1.it\Pr7.1.it.cpp(45,13): warning C4566: character represented by universal-character-name '\u2193' cannot be represented in the current code page (1251)
+  Pr7.1.it.vcxproj -> C:\Users\vital\source\repos\Pr7.1.it\x64\Debug\Pr7.1.it.exe

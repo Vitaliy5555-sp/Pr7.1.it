@@ -1,0 +1,10 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+C:\Users\vital\source\repos\Pr7.1.it\Pr7.1.it\Pr7.1.it.cpp(45,13): warning C4566: character represented by universal-character-name '\u2191' cannot be represented in the current code page (1251)
+  (compiling source file '/UnitTest1.cpp')
+  
+C:\Users\vital\source\repos\Pr7.1.it\Pr7.1.it\Pr7.1.it.cpp(45,13): warning C4566: character represented by universal-character-name '\u2193' cannot be represented in the current code page (1251)
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library C:\Users\vital\source\repos\Pr7.1.it\x64\Debug\UnitTest1.lib and object C:\Users\vital\source\repos\Pr7.1.it\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> C:\Users\vital\source\repos\Pr7.1.it\x64\Debug\UnitTest1.dll
